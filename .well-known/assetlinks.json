@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "deutschintensiv.app",
+        "sha256_cert_fingerprints": ["8F:55:44:BF:F6:05:F0:38:E3:C7:11:AE:5E:78:F0:1F:CF:04:16:1B:E7:3C:00:73:55:E6:49:95:10:03:BD:4F"]
+      }
+    }]
